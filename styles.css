@@ -2338,7 +2338,9 @@ main > section.group::before { border-top-color: rgba(0,0,0,.22); }
 .zs { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 12px; margin: 0 auto; }
 .zs .pc-legend { padding: 7px 14px; border: 1.5px dashed #5E636E; border-radius: 4px; }
 .zs > span { color: #3A3F48; font-size: .9rem; font-style: italic; font-weight: 600; line-height: 1.25; text-align: center; white-space: nowrap; }
-.scale-teaser { margin-top: 44px; container-type: inline-size; }
+.teaser-video { margin: 36px 0 0; overflow: hidden; border-radius: 12px; background: #0b0e0c; }
+.teaser-video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.scale-teaser { margin-top: 56px; padding-top: 48px; border-top: 1px solid var(--line-light); container-type: inline-size; }
 .scale-show { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 28px; align-items: center; margin-top: 24px; }
 .scale-video { position: relative; margin: 0; overflow: hidden; border-radius: 12px; background: #f5f3ee; }
 .scale-video video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
