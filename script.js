@@ -189,3 +189,13 @@
 
   document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
 })();
+
+// BibTeX copy button
+document.querySelectorAll('.bibtex__copy').forEach((btn) => {
+  btn.addEventListener('click', async () => {
+    const text = btn.parentElement.querySelector('pre').textContent;
+    try { await navigator.clipboard.writeText(text); btn.textContent = 'Copied'; }
+    catch { btn.textContent = 'Press Ctrl+C'; const r = document.createRange(); r.selectNodeContents(btn.parentElement.querySelector('pre')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
+    setTimeout(() => { btn.textContent = 'Copy'; }, 1600);
+  });
+});

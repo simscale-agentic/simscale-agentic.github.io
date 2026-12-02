@@ -1616,7 +1616,7 @@ main > section.group, main > section.sub { padding-bottom: 0; }
 main > section.group { padding-top: 128px; }
 main > section.group::before { content: ""; display: block; margin: 0 0 56px; border-top: 1px solid rgba(0,0,0,.16); }
 main > section.sub { padding-top: 96px; }
-main > section#acknowledgements { padding-bottom: 150px; }
+main > section#bibtex { padding-bottom: 150px; }
 #rollouts.group { padding-top: 88px; }
 .group-title, .group > .section-head h2:not(.sub-title), .group > .plain-h2 {
   margin: 0 0 14px;
@@ -2356,3 +2356,10 @@ main > section.group::before { border-top-color: rgba(0,0,0,.22); }
 @media (prefers-reduced-motion: reduce) {
   .lc-line, .lc-pt { transition: none; }
 }
+
+/* arXiv button icon and BibTeX block */
+.title-btn__icon { flex: none; }
+.bibtex { position: relative; max-width: 860px; margin-top: 4px; background: #f4f6f1; border: 1px solid rgba(0,0,0,.1); border-radius: 10px; }
+.bibtex pre { margin: 0; padding: 18px 84px 18px 20px; overflow-x: auto; font: 13.5px/1.6 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: #1d1d1f; white-space: pre-wrap; overflow-wrap: anywhere; }
+.bibtex__copy { position: absolute; top: 10px; right: 10px; height: 28px; padding: 0 11px; color: #000; background: #fff; border: 1px solid rgba(0,0,0,.18); border-radius: 999px; font-family: inherit; font-size: 12.5px; font-weight: 500; line-height: 1; cursor: pointer; transition: border-color .16s, color .16s; }
+.bibtex__copy:hover, .bibtex__copy:focus-visible { color: #4a7a00; border-color: #76b900; }
